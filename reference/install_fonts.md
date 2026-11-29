@@ -41,19 +41,19 @@ install_fonts()
 #> ✔ Jost (WOFF2)
 #> ℹ Downloading "Jost"...
 
-#> ✔ Downloading "Montserrat"... [127ms]
+#> ✔ Downloading "Montserrat"... [121ms]
 #> 
 #> ℹ Downloading "Montserrat"...
 #> ✔ Montserrat (WOFF2)
 #> ℹ Downloading "Montserrat"...
 
-#> ✔ Downloading "Roboto"... [58ms]
+#> ✔ Downloading "Roboto"... [71ms]
 #> 
 #> ℹ Downloading "Roboto"...
 #> ✔ Roboto (WOFF2)
 #> ℹ Downloading "Roboto"...
 
-#> ✔ Downloading "Open Sans"... [65ms]
+#> ✔ Downloading "Open Sans"... [76ms]
 #> 
 #> ℹ Downloading "Open Sans"...
 #> ✔ Open Sans (WOFF2)
@@ -71,7 +71,7 @@ install_fonts()
 #> ℹ Cache: /home/runner/.cache/R/cardargus
 #> ℹ Downloading "Open Sans"...
 
-#> ✔ Downloading "Open Sans"... [70ms]
+#> ✔ Downloading "Open Sans"... [79ms]
 #> 
 install_fonts(c("Jost", "Roboto"))
 #> 
@@ -101,7 +101,7 @@ install_fonts(c("Jost", "Roboto"))
 #> ℹ Cache: /home/runner/.cache/R/cardargus
 #> ℹ Downloading "Roboto"...
 
-#> ✔ Downloading "Roboto"... [31ms]
+#> ✔ Downloading "Roboto"... [34ms]
 #> 
 # }
 ```
