@@ -18,8 +18,8 @@ não são baixados.
 }
 \description{
 Busca a resposta da CSS API e baixa cada bloco cujo \code{unicode-range} cubra
-algum dos code points pedidos (ex. \emph{latin-ext} para "Łódź", \emph{vietnamese}
-para "Việt"). Cada bloco é validado por magic bytes e cacheado como
+algum dos code points pedidos (ex. \emph{latin-ext} para \code{U+0141}, \emph{vietnamese}
+para \verb{U+1EC7}). Cada bloco é validado por magic bytes e cacheado como
 \verb{<key>_blk-<slug>.<ext>} com sidecar \code{.range} (#29).
 }
 \keyword{internal}
