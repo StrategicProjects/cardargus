@@ -164,7 +164,7 @@ font_cache_dir <- function(persistent = TRUE) {
 #' re-baixadas sob demanda. Nada é apagado: fontes locais registradas via
 #' [register_font()] vivem no mesmo diretório com o mesmo padrão de nome e
 #' podem ser restauradas da quarentena (ou re-registradas). Subsets de glifos
-#' ("_sub<hash>") não são afetados e ficam no cache.
+#' (`_sub<hash>`) não são afetados e ficam no cache.
 #'
 #' @param dir Diretório de cache de fontes.
 #' @return `TRUE` (invisível) se a migração rodou nesta chamada.

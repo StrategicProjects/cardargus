@@ -20,6 +20,6 @@ move as fontes completas para a subpasta \verb{stale-pre-0.3.1/} — elas serão
 re-baixadas sob demanda. Nada é apagado: fontes locais registradas via
 \code{\link[=register_font]{register_font()}} vivem no mesmo diretório com o mesmo padrão de nome e
 podem ser restauradas da quarentena (ou re-registradas). Subsets de glifos
-("_sub\if{html}{\out{<hash>}}") não são afetados e ficam no cache.
+(\verb{_sub<hash>}) não são afetados e ficam no cache.
 }
 \keyword{internal}

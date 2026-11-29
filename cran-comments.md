@@ -1,5 +1,17 @@
 # cran-comments — cardargus 0.3.1
 
+## Resubmission
+
+This is a resubmission. The previous upload (2026-11-29) was stopped by the
+incoming pre-tests with one NOTE:
+
+    checking HTML version of manual ... NOTE
+    migrate_font_cache.Rd:23: Error: <hash> is not recognized!
+
+A file-name placeholder written as `<hash>` in the documentation was being
+passed through as raw HTML. It is now marked up as verbatim text, and the
+rendered HTML of all Rd files was scanned for other unrecognized tags (none).
+
 ## Submission summary
 
 This is a patch release with bug fixes only; there are no API changes.
@@ -22,10 +34,9 @@ This is a patch release with bug fixes only; there are no API changes.
 
 ## R CMD check results
 
-0 errors | 0 warnings | 0 notes
-
-(Locally, one environment-only NOTE appears: "Skipping checking HTML
-validation" because the HTML Tidy shipped with macOS is too old.)
+0 errors | 0 warnings | 0 notes on the CRAN pre-test flavors, apart from the
+NOTE fixed above. Locally the HTML validation is skipped (the HTML Tidy
+shipped with macOS is too old), which is how that NOTE was missed.
 
 Verified locally with `R CMD check --as-cran --run-donttest`. The font cache
 policy from previous releases is retained: checks never write to the user's
