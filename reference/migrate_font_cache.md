@@ -9,7 +9,7 @@ via
 [`register_font()`](https://strategicprojects.github.io/cardargus/reference/register_font.md)
 vivem no mesmo diretório com o mesmo padrão de nome e podem ser
 restauradas da quarentena (ou re-registradas). Subsets de glifos
-("\_sub") não são afetados e ficam no cache.
+(`_sub<hash>`) não são afetados e ficam no cache.
 
 ## Usage
 
