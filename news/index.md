@@ -2,6 +2,8 @@
 
 ## cardargus 0.3.1
 
+CRAN release: 2026-11-29
+
 ### Bug fixes
 
 - Full-font embedding no longer caches the *Cyrillic* subset of Google’s

@@ -38,11 +38,11 @@
 <div class="row">
   <main id="main" class="col-md-9"><div class="page-header">
       <img src="../logo.svg" class="logo" alt=""><h1>Changelog</h1>
-      <small>Source: <a href="https://github.com/StrategicProjects/cardargus/blob/main/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
+      <small>Source: <a href="https://github.com/StrategicProjects/cardargus/blob/v0.3.1/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
     </div>
 
     <div class="section level2">
-<h2 class="pkg-version" data-toc-text="0.3.1" id="cardargus-031">cardargus 0.3.1<a class="anchor" aria-label="anchor" href="#cardargus-031"></a></h2>
+<h2 class="pkg-version" data-toc-text="0.3.1" id="cardargus-031">cardargus 0.3.1<a class="anchor" aria-label="anchor" href="#cardargus-031"></a></h2><p class="text-muted">CRAN release: 2026-11-29</p>
 <div class="section level3">
 <h3 id="bug-fixes-0-3-1">Bug fixes<a class="anchor" aria-label="anchor" href="#bug-fixes-0-3-1"></a></h3>
 <ul><li>Full-font embedding no longer caches the <em>Cyrillic</em> subset of Google’s CSS response (<a href="https://github.com/StrategicProjects/cardargus/issues/27" class="external-link">#27</a>). The Google Fonts CSS API splits its response into one <code>@font-face</code> block per script, listing Cyrillic first; the download fallback used to take the first <code><a href="https://rdrr.io/r/base/connections.html" class="external-link">url()</a></code> it found, so the cached “full” WOFF2 could not render Latin text and <code><a href="../reference/save_svg.html">save_svg()</a></code> without <code>subset_fonts</code> fell back to system fonts. The downloader now parses every <code>@font-face</code> block and picks the one whose <code>unicode-range</code> covers Basic Latin (both for WOFF2 and for the TTF fallback). Glyph subsets requested via <code>subset_fonts</code> were never affected.</li>
