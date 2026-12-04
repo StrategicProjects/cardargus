@@ -41,10 +41,10 @@ Path to the saved SVG file.
 ``` r
 svg <- svg_card("FAR", list(), list())
 save_svg(svg, tempfile(fileext = ".svg"))
-#> [1] "/tmp/RtmpLbPipj/file1b305a124d8b.svg"
+#> [1] "/tmp/RtmpLj3XlR/file1e2ab04496b.svg"
 
 # Much smaller file: embed only the glyphs the card uses
 save_svg(svg, tempfile(fileext = ".svg"), subset_fonts = TRUE)
 #> Warning: Could not download a subset of font "Jost"; using the full font.
-#> [1] "/tmp/RtmpLbPipj/file1b303a4a382f.svg"
+#> [1] "/tmp/RtmpLj3XlR/file1e2a6652e07d.svg"
 ```
