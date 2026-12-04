@@ -14,7 +14,10 @@ Authors@R: c(
     person("Diogo", "Bezerra", email = "diogo.bezerra@ufpe.br", role = "aut",
            comment = c(ORCID = "0000-0002-1216-8674")),
     person("Júlia", "Nascimento Barreto", email = "juliabarreto@gd.seplag.pe.gov.br", role = "aut",
-           comment = c(ORCID = "0009-0004-2851-7770")))
+           comment = c(ORCID = "0009-0004-2851-7770")),
+    person("Hortênsia", "Nunes Braz de Oliveira",
+           email = "hortensia.nunes@condepefidem.pe.gov.br", role = "aut",
+           comment = c(ORCID = "0009-0002-3638-7211")))
 Description: Create self-contained SVG information cards with embedded 'Google 
     Fonts', shields-style badges, and custom logos. Cards are fully 
     portable SVG files ideal for dashboards, reports, and web applications.
